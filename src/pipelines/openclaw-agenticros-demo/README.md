@@ -646,6 +646,18 @@ pnpm install
 pnpm build
 ```
 
+#### Patch OpenClaw for Voice Output
+
+The skills repository carries the OpenClaw changes used by the voice pipeline: the `tts-http` speech provider with streamed TTS for OpenResponses, sentence-final `.` handling for English replies, and a speaker queue that keeps spoken announcements and replies in order. Apply them to the `openclaw` submodule, rebuild it, and restart the gateway:
+
+```bash
+cd ~/robotics-ai-suite/src/pipelines/openclaw-agenticros-demo/agenticros-vla-skill
+./scripts/apply_openclaw_patches.sh --check              # report whether the patches are applied
+./scripts/apply_openclaw_patches.sh --build --restart
+```
+
+The script applies the patches with `git am` on top of the pinned OpenClaw commit and can be re-run safely. If the `openclaw` checkout has uncommitted changes, for example from an earlier manually applied TTS patch, add `--stash-local-changes`.
+
 #### Switch the OpenClaw Plugin to the Skills Repository
 
 The plugin from the `agenticros` submodule does not include the skill tools, and OpenClaw silently drops tools that a plugin does not declare. Make OpenClaw load the plugin from the skills repository instead. `setup_gateway_plugin.sh` (section 4) adds the submodule plugin to `plugins.load.paths`; remove that entry so that only one `agenticros` plugin path remains:
