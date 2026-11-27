@@ -689,7 +689,8 @@ The script can be re-run safely. It:
 3. Writes `skillPaths` and the default task bindings (navigation `navigate_to_pose` / `go_to_table`, VLA `pick_apple`) without overwriting tasks you have customized
 4. Enables `skills.mission.announcementProtocol`, which injects the "announce every step" rule into each turn
 5. Limits the main agent to the robot tools plus `tts` (`minimal` + `alsoAllow`), only if the agent still uses the default tool profile
-6. Restarts the OpenClaw gateway (only if the config changed or it is unhealthy) and rosbridge
+6. Sets `agents.list[main].skills` to `[]` when the main agent uses the `minimal` tool profile and has no `skills` setting: the `minimal` profile cannot load skills, and a listed skill only makes the model call a tool that does not exist
+7. Restarts the OpenClaw gateway (only if the config changed or it is unhealthy) and rosbridge
 
 > [!IMPORTANT]
 >
@@ -705,15 +706,17 @@ By default OpenClaw exposes many general-purpose tools and a long workspace prom
 cd ~/robotics-ai-suite/src/pipelines/openclaw-agenticros-demo/agenticros-vla-skill
 ./scripts/apply_openclaw_trim.sh                      # dry-run, prints the plan
 ./scripts/apply_openclaw_trim.sh --apply --restart
+# ./scripts/apply_openclaw_trim.sh --apply --config-only --restart   # openclaw.json only, workspace untouched
 ```
 
 It:
 
 - limits the main agent's visible tools to the robot tools plus `tts`/`asr`/`transcribe` (`minimal` + `alsoAllow`),
-- replaces `~/openclaw-workspace/AGENTS.md` with the robot multi-step task protocol only, and moves `MEMORY.md` and `memory/*.md` out of the prompt context (originals are backed up under `~/openclaw-workspace-archive-<date>/`),
+- sets the main agent's `skills` to `[]` under the same condition as the stack script (an explicit `skills` setting is kept),
+- in the main agent's workspace (the one the gateway uses: `agents.list[main].workspace`, else `agents.defaults.workspace`, which is `~/openclaw-workspace` with the configuration above), replaces `AGENTS.md` with the robot multi-step task protocol only, and moves `MEMORY.md` and `memory/*.md` out of the prompt context (originals are backed up under `~/openclaw-workspace-archive-<date>/`),
 - enables the announcement protocol, and leaves the model/provider configuration untouched.
 
-Recorded effect: visible tools 43 → 17, first-turn input about 24.2K → 10.4K tokens. See `docs/openclaw-prompt-trim.md` and `docs/prompt-trimming-2026-08-11.md` in the skills repository for details and how to roll back.
+Recorded effect: visible tools 43 → 17, first-turn input about 24.2K → 10.4K tokens; the empty `skills` list was added later and removes about 1.6K more tokens. See `docs/openclaw-prompt-trim.md` and `docs/prompt-trimming-2026-08-11.md` in the skills repository for details and how to roll back.
 
 ## Running the Demo
 
@@ -897,6 +900,14 @@ Apple pick task completed
 ```
 
 The announcement texts come from the task configuration (`skills.navigation.tasks` / `skills.vla.tasks`), so they match whatever you configured.
+
+#### Requests Unrelated to the Robot
+
+```text
+今天天气怎么样
+```
+
+**Expected behavior:** the agent answers directly in one or two sentences without calling any robot tool, and says so if the answer needs live data it cannot get. If a robot step fails (the tool returns `"success": false`), the agent says which step failed and does not send that step's completion announcement.
 
 ## Troubleshooting
 
