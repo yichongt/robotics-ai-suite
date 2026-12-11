@@ -1,0 +1,59 @@
+{
+ "冰箱": {
+  "x": -2.0,
+  "y": 0.08,
+  "yaw_deg": 180.0,
+  "src": "fridge_right_group",
+  "obj_xy": [
+   -3.247,
+   0.084
+  ]
+ },
+ "水池": {
+  "x": -1.55,
+  "y": -2.59,
+  "yaw_deg": -90.0,
+  "src": "sink_main_group",
+  "obj_xy": [
+   -1.55,
+   -3.696
+  ]
+ },
+ "灶台": {
+  "x": -2.15,
+  "y": -2.44,
+  "yaw_deg": 180.0,
+  "src": "stove_right_group",
+  "obj_xy": [
+   -3.331,
+   -2.44
+  ]
+ },
+ "咖啡机": {
+  "x": -2.2,
+  "y": -0.5,
+  "yaw_deg": 180.0,
+  "src": "coffee_machine_right_group",
+  "obj_xy": [
+   -3.453,
+   -0.503
+  ]
+ },
+ "小烤箱": {
+  "x": -0.6,
+  "y": -2.43,
+  "yaw_deg": -90.0,
+  "src": "toaster_oven_main_group",
+  "obj_xy": [
+   -0.599,
+   -3.689
+  ]
+ },
+ "桌子": {
+  "x": -0.5,
+  "y": 0.0,
+  "yaw_deg": 0.0,
+  "src": "grail_table_grail_group",
+  "note": "class home pose, 0.75 m in front of the table (spawn pose (0,0) is too close to it)"
+ }
+}

@@ -1,0 +1,1225 @@
+{
+ "robot_start_world": [
+  1.5,
+  -4.0,
+  3.141592653589793
+ ],
+ "fixtures": {
+  "wall_room": {
+   "cls": "Wall",
+   "world_pos": [
+    2.6,
+    0.02,
+    1.5
+   ],
+   "size": [
+    2.64,
+    1.5,
+    0.02
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.1,
+    -4.02
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_backing_room": {
+   "cls": "Wall",
+   "world_pos": [
+    2.7,
+    0.14,
+    1.38
+   ],
+   "size": [
+    2.74,
+    1.62,
+    0.1
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.2,
+    -4.14
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_right_room": {
+   "cls": "Wall",
+   "world_pos": [
+    5.22,
+    -2.6,
+    1.5
+   ],
+   "size": [
+    2.64,
+    1.5,
+    0.02
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.72,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_right_backing_room": {
+   "cls": "Wall",
+   "world_pos": [
+    5.34,
+    -2.6,
+    1.38
+   ],
+   "size": [
+    2.64,
+    1.62,
+    0.1
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.84,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_left_room": {
+   "cls": "Wall",
+   "world_pos": [
+    -0.02,
+    -2.6,
+    1.5
+   ],
+   "size": [
+    2.64,
+    1.5,
+    0.02
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    1.52,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_left_backing_room": {
+   "cls": "Wall",
+   "world_pos": [
+    -0.14,
+    -2.6,
+    1.38
+   ],
+   "size": [
+    2.8400000000000003,
+    1.62,
+    0.1
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    1.64,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_front_room": {
+   "cls": "Wall",
+   "world_pos": [
+    2.6,
+    -5.22,
+    1.5
+   ],
+   "size": [
+    2.64,
+    1.5,
+    0.02
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.1,
+    1.22
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "wall_front_backing_room": {
+   "cls": "Wall",
+   "world_pos": [
+    2.6,
+    -5.34,
+    1.38
+   ],
+   "size": [
+    2.8400000000000003,
+    1.62,
+    0.1
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.1,
+    1.34
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "floor_room": {
+   "cls": "Floor",
+   "world_pos": [
+    2.6,
+    -2.6,
+    -0.02
+   ],
+   "size": [
+    2.64,
+    2.64,
+    0.02
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.1,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "floor_backing_room": {
+   "cls": "Floor",
+   "world_pos": [
+    2.6,
+    -2.6,
+    -0.14
+   ],
+   "size": [
+    2.64,
+    2.64,
+    0.1
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.1,
+    -1.4
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "outlet_room": {
+   "cls": "WallAccessory",
+   "world_pos": [
+    4.55,
+    0.0,
+    1.2
+   ],
+   "size": [
+    3e-05,
+    3e-05,
+    3e-05
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.05,
+    -4.0
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "light_switch_room": {
+   "cls": "WallAccessory",
+   "world_pos": [
+    1.8,
+    0.0,
+    1.2
+   ],
+   "size": [
+    3e-05,
+    3e-05,
+    3e-05
+   ],
+   "world_rot": -1.57,
+   "map_xy": [
+    -0.3,
+    -4.0
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "light_switch_2_room": {
+   "cls": "WallAccessory",
+   "world_pos": [
+    1.9,
+    0.0,
+    1.2
+   ],
+   "size": [
+    3e-05,
+    3e-05,
+    3e-05
+   ],
+   "world_rot": -1.57,
+   "map_xy": [
+    -0.4,
+    -4.0
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "utensil_rack_room": {
+   "cls": "WallAccessory",
+   "world_pos": [
+    4.05,
+    -0.06999999999999999,
+    1.2
+   ],
+   "size": [
+    0.35108933138801834,
+    0.13622483698980514,
+    0.32000000000000006
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.55,
+    -3.93
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "outlet_2_room": {
+   "cls": "WallAccessory",
+   "world_pos": [
+    5.2,
+    -3.0,
+    1.2
+   ],
+   "size": [
+    3e-05,
+    3e-05,
+    3e-05
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.7,
+    -1.0
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "cab_1_main_group": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    2.05,
+    -0.2,
+    1.85
+   ],
+   "size": [
+    1.0,
+    0.4,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.8
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "cab_2_main_group": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    3.05,
+    -0.2,
+    1.85
+   ],
+   "size": [
+    1.0,
+    0.4,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.55,
+    -3.8
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "cab_main_main_group": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    4.05,
+    -0.2,
+    1.85
+   ],
+   "size": [
+    1.0,
+    0.4,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.55,
+    -3.8
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "cab_corner_main_group": {
+   "cls": "Box",
+   "world_pos": [
+    4.875,
+    -0.2,
+    1.85
+   ],
+   "size": [
+    0.65,
+    0.4,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.375,
+    -3.8
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "cab_corner_2_main_group": {
+   "cls": "Box",
+   "world_pos": [
+    5.0,
+    -0.525,
+    1.85
+   ],
+   "size": [
+    0.4,
+    0.25,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.5,
+    -3.475
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "sink_main_group": {
+   "cls": "Sink",
+   "world_pos": [
+    3.05,
+    -0.3042811474389132,
+    0.9054318414474662
+   ],
+   "size": [
+    0.97,
+    0.5214377051221734,
+    0.23677130748404732
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.55,
+    -3.696
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "counter_main_main_group": {
+   "cls": "Counter",
+   "world_pos": [
+    3.05,
+    -0.325,
+    0.46
+   ],
+   "size": [
+    3.0,
+    0.65,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.55,
+    -3.675
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "counter_corner_main_main_group": {
+   "cls": "Counter",
+   "world_pos": [
+    4.875,
+    -0.3,
+    0.46
+   ],
+   "size": [
+    0.65,
+    0.6,
+    0.92
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.375,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_1_main_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    2.05,
+    -0.265,
+    0.024999999999999988
+   ],
+   "size": [
+    1.0,
+    0.53,
+    0.05
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.735
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_1_main_group_1": {
+   "cls": "Drawer",
+   "world_pos": [
+    2.05,
+    -0.3,
+    0.15499999999999997
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.21
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_1_main_group_2": {
+   "cls": "Drawer",
+   "world_pos": [
+    2.05,
+    -0.3,
+    0.365
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.21
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_1_main_group_3": {
+   "cls": "Drawer",
+   "world_pos": [
+    2.05,
+    -0.3,
+    0.575
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.21
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_1_main_group_4": {
+   "cls": "Drawer",
+   "world_pos": [
+    2.05,
+    -0.3,
+    0.7849999999999999
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.21
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.55,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_2_main_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    3.05,
+    -0.265,
+    0.024999999999999988
+   ],
+   "size": [
+    1.0,
+    0.53,
+    0.05
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.55,
+    -3.735
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_2_main_group_1": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    3.05,
+    -0.3,
+    0.47
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.84
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -1.55,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "dishwasher_main_group": {
+   "cls": "Dishwasher",
+   "world_pos": [
+    3.875,
+    -0.32480674594773234,
+    0.4449999999999999
+   ],
+   "size": [
+    0.65,
+    0.6,
+    0.89
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.375,
+    -3.675
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_3_main_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    4.375,
+    -0.265,
+    0.024999999999999932
+   ],
+   "size": [
+    0.35,
+    0.53,
+    0.05
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.875,
+    -3.735
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "stack_3_main_group_1": {
+   "cls": "SingleCabinet",
+   "world_pos": [
+    4.375,
+    -0.3,
+    0.4699999999999999
+   ],
+   "size": [
+    0.35,
+    0.6,
+    0.84
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.875,
+    -3.7
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "toaster_oven_main_group": {
+   "cls": "ToasterOven",
+   "world_pos": [
+    2.0988157724396146,
+    -0.31086849732194544,
+    1.0717260447766486
+   ],
+   "size": [
+    0.5197155849543651,
+    0.2899999999999999,
+    0.2974520895532972
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -0.599,
+    -3.689
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "plant_main_group": {
+   "cls": "Accessory",
+   "world_pos": [
+    4.369942643658792,
+    -0.2734740022873235,
+    1.0282464815428212
+   ],
+   "size": [
+    0.17105109232939614,
+    0.15902685545079226,
+    0.21
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -2.87,
+    -3.727
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "knife_block_main_group": {
+   "cls": "Accessory",
+   "world_pos": [
+    5.057732686527066,
+    -0.4704114610711232,
+    1.0939137055398653
+   ],
+   "size": [
+    0.12,
+    0.24082824604701927,
+    0.3415565208293643
+   ],
+   "world_rot": -1.5700000524520874,
+   "map_xy": [
+    -3.558,
+    -3.53
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "paper_towel_main_group": {
+   "cls": "Accessory",
+   "world_pos": [
+    4.8785986377665225,
+    -0.1201405126060279,
+    1.088
+   ],
+   "size": [
+    0.17868220452155548,
+    0.16494180828641505,
+    0.33
+   ],
+   "world_rot": 0.0,
+   "map_xy": [
+    -3.379,
+    -3.88
+   ],
+   "map_yaw_deg": -180.0
+  },
+  "counter_1_right_group": {
+   "cls": "Counter",
+   "world_pos": [
+    4.874999081700917,
+    -0.8999988062066548,
+    0.46
+   ],
+   "size": [
+    0.5,
+    0.65,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.375,
+    -3.1
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "counter_corner_left_right_group": {
+   "cls": "Counter",
+   "world_pos": [
+    4.87500009183232,
+    -0.6249988062085101,
+    0.46
+   ],
+   "size": [
+    0.05,
+    0.65,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.375,
+    -3.375
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stove_right_group": {
+   "cls": "Stove",
+   "world_pos": [
+    4.83099741671153,
+    -1.5595652423207196,
+    0.6033767092203072
+   ],
+   "size": [
+    0.8191331954735115,
+    0.66,
+    0.9254161721538465
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.331,
+    -2.44
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "counter_2_right_group": {
+   "cls": "Counter",
+   "world_pos": [
+    4.874992032331069,
+    -2.8191320016672194,
+    0.46
+   ],
+   "size": [
+    1.7,
+    0.65,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.375,
+    -1.181
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "fridge_right_group": {
+   "cls": "FridgeBottomFreezer",
+   "world_pos": [
+    4.746753608168913,
+    -4.0841315354925625,
+    0.875
+   ],
+   "size": [
+    0.78,
+    0.8,
+    1.75
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.247,
+    0.084
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "fridge_housing_right_group": {
+   "cls": "HousingCabinet",
+   "world_pos": [
+    4.809987385727052,
+    -4.084131762900354,
+    0.885
+   ],
+   "size": [
+    0.8300000000000001,
+    0.78,
+    1.77
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.31,
+    0.084
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_1_right_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    0.25,
+    -0.265,
+    0.024999999999999988
+   ],
+   "size": [
+    0.5,
+    0.53,
+    0.05
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    1.25,
+    -3.735
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_1_right_group_1": {
+   "cls": "SingleCabinet",
+   "world_pos": [
+    4.899999081700749,
+    -0.8999988980367825,
+    0.365
+   ],
+   "size": [
+    0.5,
+    0.6,
+    0.63
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -3.1
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_1_right_group_2": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899999081700749,
+    -0.8999988980367825,
+    0.7849999999999999
+   ],
+   "size": [
+    0.5,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -3.1
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_2_right_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    1.8191331954735115,
+    -0.265,
+    0.024999999999999988
+   ],
+   "size": [
+    1.0,
+    0.53,
+    0.05
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -0.319,
+    -3.735
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_2_right_group_1": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    4.899993317952687,
+    -2.469132093499708,
+    0.365
+   ],
+   "size": [
+    1.0,
+    0.6,
+    0.63
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -1.531
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_2_right_group_2": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899994236253963,
+    -2.2191320935013947,
+    0.7849999999999999
+   ],
+   "size": [
+    0.5,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -1.781
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_2_right_group_3": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899992399651411,
+    -2.7191320934980214,
+    0.7849999999999999
+   ],
+   "size": [
+    0.5,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -1.281
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_3_right_group_base": {
+   "cls": "Box",
+   "world_pos": [
+    2.6691331954735116,
+    -0.265,
+    0.024999999999999988
+   ],
+   "size": [
+    0.7,
+    0.53,
+    0.05
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -1.169,
+    -3.735
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_3_right_group_1": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899990195728349,
+    -3.319132093493974,
+    0.15499999999999997
+   ],
+   "size": [
+    0.7,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -0.681
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_3_right_group_2": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899990195728349,
+    -3.319132093493974,
+    0.365
+   ],
+   "size": [
+    0.7,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -0.681
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_3_right_group_3": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899990195728349,
+    -3.319132093493974,
+    0.575
+   ],
+   "size": [
+    0.7,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -0.681
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "stack_3_right_group_4": {
+   "cls": "Drawer",
+   "world_pos": [
+    4.899990195728349,
+    -3.319132093493974,
+    0.7849999999999999
+   ],
+   "size": [
+    0.7,
+    0.6,
+    0.21
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.4,
+    -0.681
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "cab_1_right_group": {
+   "cls": "SingleCabinet",
+   "world_pos": [
+    4.999999081700073,
+    -0.8999992653572928,
+    1.85
+   ],
+   "size": [
+    0.5,
+    0.4,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.5,
+    -3.1
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "microwave_right_group": {
+   "cls": "Microwave",
+   "world_pos": [
+    4.955607309751012,
+    -1.5595657219677084,
+    1.6331324764463748
+   ],
+   "size": [
+    0.8191331954735115,
+    0.44999999999999996,
+    0.48626495289274924
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.456,
+    -2.44
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "cab_micro_right_group": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    4.999996658976681,
+    -1.559565863089599,
+    2.093132476446375
+   ],
+   "size": [
+    0.8191331954735115,
+    0.4,
+    0.4337350471072508
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.5,
+    -2.44
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "cab_2_right_group": {
+   "cls": "SingleCabinet",
+   "world_pos": [
+    4.999994236253288,
+    -2.219132460821905,
+    1.8500000000000005
+   ],
+   "size": [
+    0.5,
+    0.4,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.5,
+    -1.781
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "shelves_right_group": {
+   "cls": "OpenCabinet",
+   "world_pos": [
+    4.99999111402895,
+    -3.0691324608161707,
+    1.8500000000000005
+   ],
+   "size": [
+    1.2,
+    0.4,
+    0.92
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.5,
+    -0.931
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "cab_3_right_group": {
+   "cls": "HingeCabinet",
+   "world_pos": [
+    4.809987385727052,
+    -4.084131762900354,
+    2.04
+   ],
+   "size": [
+    0.8300000000000001,
+    0.78,
+    0.54
+   ],
+   "world_rot": -1.5708,
+   "map_xy": [
+    -3.31,
+    0.084
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "toaster_right_group": {
+   "cls": "Toaster",
+   "world_pos": [
+    4.983060826738812,
+    -3.2216696864937373,
+    1.0330000000000001
+   ],
+   "size": [
+    0.17942242144029572,
+    0.3491392236297604,
+    0.22
+   ],
+   "world_rot": -1.5707999467849731,
+   "map_xy": [
+    -3.483,
+    -0.778
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "coffee_machine_right_group": {
+   "cls": "CoffeeMachine",
+   "world_pos": [
+    4.953179960226264,
+    -3.4967471722210672,
+    1.088
+   ],
+   "size": [
+    0.18399296268407522,
+    0.4773902503059348,
+    0.33
+   ],
+   "world_rot": -1.5707999467849731,
+   "map_xy": [
+    -3.453,
+    -0.503
+   ],
+   "map_yaw_deg": -270.0
+  },
+  "grail_table_grail_group": {
+   "cls": "Accessory",
+   "world_pos": [
+    0.8469870000000009,
+    -3.9999999650051685,
+    0.245018
+   ],
+   "size": [
+    2.0,
+    0.6,
+    0.04
+   ],
+   "world_rot": -1.5406263172192243,
+   "map_xy": [
+    0.653,
+    -0.0
+   ],
+   "map_yaw_deg": -268.3
+  }
+ }
+}
