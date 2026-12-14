@@ -22,6 +22,7 @@ The measurements behind that design are in [docs/design-notes.md](docs/design-no
 | `demo/` | start/stop/health scripts of the simulator + WBC + FAST-LIO + Nav2 + rosbridge stack, background RL (`rl_background.sh`), classroom simulator launcher without cameras (`sim_launch.py`) |
 | `class/` | classroom mode switch (`class_mode.sh on/off`), the buttons behind the desktop icons (`btn.sh`, `install_desktop.sh`), input method, chat reset, kitchen plan and standing-point data, per-turn rules (`protocol.class.txt`) |
 | `class/instructor_runbook.md`, `class/student_task_card.md` | instructor and student handouts (Chinese) |
+| `loadtest/rl_run.sh`, `loadtest/pin.py` | run-time helpers of the RL icons (`demo/rl_background.sh` calls them from `~/loadtest/`) |
 | `class/tests/` | replay and end-to-end test harnesses (tool-call replay against OVMS, real-position benchmark through the gateway) |
 | `docs/design-notes.md` | dated notes: what was measured, what failed, what was fixed |
 
@@ -31,8 +32,11 @@ The measurements behind that design are in [docs/design-notes.md](docs/design-no
   timeout, `ROSBRIDGE_ADDRESS`) and its unit tests are part of AgenticROS itself: branch `yct/classroom-mode` of the
   AgenticROS development repository, with `docs/classroom-mode.md`. Classroom mode is off by default; with it off the
   plugin behaves as before.
-* **Machine installation and replication scripts** (OS packages, OpenClaw/OVMS/ROS/WBC/Nav2 builds, model staging,
-  load-test harness) depend on internal repositories, mirrors and lab machines and are not included here.
+* **Machine installation and replication** (OS packages, OpenClaw/OVMS/ROS/WBC/Nav2 builds, model staging, the pinned list of source
+  repositories and of every download, the new-machine runbook) is maintained in the same internal AgenticROS branch, directory
+  `deploy/classroom-kit`. It depends on internal repositories, mirrors and lab machines and is not part of this directory.
+  Two details the scripts here rely on: the WBC simulator config must use DDS domain 99 (`DOMAIN_ID: 99` in `g1_29dof_sonic_model12.yaml`),
+  and the WBC controller needs a local patch that makes its 500 ms LowState timeout configurable (otherwise a 0.6 s simulator stall stops it).
 
 ## Assumptions
 
